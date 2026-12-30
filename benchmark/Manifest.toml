@@ -255,10 +255,10 @@ deps = ["LinearAlgebra", "Random"]
 uuid = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 
 [[SplittablesBase]]
-deps = ["Setfield", "Test"]
-git-tree-sha1 = "e08a62abc517eb79667d0a29dc08a3b589516bb5"
+deps = ["Test"]
+git-tree-sha1 = "23b8188d1ffef05d54b38114f6dae54bc1fd4133"
 uuid = "171d559e-b47b-412a-8079-5efa626c420e"
-version = "0.1.15"
+version = "0.1.16"
 
 [[StaticArrays]]
 deps = ["LinearAlgebra", "Random", "Statistics"]
